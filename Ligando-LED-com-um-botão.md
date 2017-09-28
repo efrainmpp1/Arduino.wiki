@@ -8,6 +8,7 @@ Muitas vezes utilizamos botões em nosso cotidiano para ligarmos luzes em nossa 
 
 # Código
 
+``` c++
  int led = 13;   
 int botao = 12; 
  
@@ -33,6 +34,7 @@ void loop() {
     digitalWrite(led,LOW);  //Botão não pressionado, apaga o led.    
   }       
 }
+```
 
 # Referencias 
 
