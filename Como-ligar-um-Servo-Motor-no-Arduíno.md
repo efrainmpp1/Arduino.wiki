@@ -11,7 +11,7 @@ Para realizarem seus movimentos muitos robôs utilizam os motores para isso,seja
 ```c++
 #include <Servo.h> /*mostro uma serie de comandos que estão
 alocados na biblioteca do arduino,eles servirão para podermos 
-controlar o arduino */ 
+controlar o servo */ 
 Servo oi; // Nomeio meu motor com o nome "oi"
 int pos = 0 ;
 void setup() {
