@@ -23,8 +23,8 @@ void setup()
   motor.attach(9); // Dados do servo incluidos no pino 9   
   pinMode(BotaoDaEquerda, INPUT); /*pino definido como uma entrada de informação
   nesse caso a de que se o botão está pressionado ou não */     
-  digitalWrite(BotaoDaEquerda, HIGH); /* Pino está com energia porem não tem um circuito
-  fechado pois nosso botão esta no meio,quando pressionarmos o botão o circuito se fechara */ 
+  digitalWrite(BotaoDaEquerda, HIGH);/* Pino está com energia porem não tem um circuito
+  fechado pois nosso botão esta no meio,quando pressionarmos o botão o circuito se fechara*/ 
   pinMode(BotaoDoMeio, INPUT);
   digitalWrite(BotaoDoMeio, HIGH);
   pinMode(BotaoDaDireita, INPUT);
