@@ -1,6 +1,7 @@
 # Introdução
 
-Para realizarem seus movimentos muitos robôs utilizam os motores para isso,seja para mover a roda,o braço e etc.Uma pequena curiosidade a respeito do Servo Motor é que eles tem liberdade para andar 180° porém não é tão preciso quando se fala em posição.
+Para realizarem seus movimentos muitos robôs utilizam os motores para isso,seja para mover a roda,o braço e etc.Agora iremos trabalhar um tipo de motor bem simples,o servo motor,capaz de ajudar no direcionamento de um robô.Uma pequena curiosidade a respeito do Servo Motor é que eles tem liberdade para andar 180° porém não é tão preciso quando se fala em posição.
+![](http://www.robotshop.com/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/h/s/hs-53-feather-nylon-gear-servo-motor.jpg)
 
 # Montagem
 
