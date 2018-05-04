@@ -18,5 +18,5 @@ No SI a unidade adotada para esta grandeza é o ohm (**Ω**)
 Como estamos trabalhando no Arduíno e protoboard os resistores que utilizamos são bem simples de manusear e para identificar suas resistências tem um padrão definido nas suas cores e listras.
 
 ![](https://www.dinoimporta.com.br/produtos/img/codigo_de_cores_resistores.jpg)  
-### Na próxima aula continuaremos com resistores em série,resistores não-ôhmicos
+### Na próxima aula continuaremos com resistores em série e com resistores não-ôhmicos
    
